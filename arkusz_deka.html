@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: Arial, sans-serif; font-size: 11pt; margin: 2cm; color: #000; }
+  h1 { text-align: center; font-size: 14pt; margin-bottom: 4px; }
+  h2 { text-align: center; font-size: 12pt; font-weight: normal; margin-top: 2px; }
+  h3 { font-size: 11pt; margin-top: 18px; margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+  td, th { border: 1px solid #000; padding: 5px 8px; font-size: 10.5pt; }
+  th { background: #d9e1f2; font-weight: bold; }
+  .student-label { width: 35%; background: #f2f2f2; font-weight: bold; }
+  .question-col { width: 45%; background: #dce6f1; }
+  .answer-col { width: 55%; }
+  .header-row td { background: #1f3864; color: white; font-weight: bold; text-align: center; }
+  .section-note { font-size: 9.5pt; color: #444; margin-bottom: 6px; font-style: italic; }
+  .bold { font-weight: bold; }
+  p { margin: 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>EGZAMIN KOŃCOWY – PROJEKT INDYWIDUALNY</h1>
+<h2>Metody zarządzania sztuczną inteligencją</h2>
+<p style="text-align:center; font-size:9.5pt;">Arkusz uzupełniany przez studenta podczas zajęć.</p>
+
+<h3>Dane studenta</h3>
+<table>
+  <tr><td class="student-label">Imię i nazwisko</td><td></td></tr>
+  <tr><td class="student-label">Numer albumu</td><td></td></tr>
+  <tr><td class="student-label">Data</td><td>19.04.2026</td></tr>
+  <tr><td class="student-label">Grupa</td><td></td></tr>
+  <tr><td class="student-label">Przydzielona organizacja / firma</td><td><strong>DEKA Furniture Sp. z o.o.</strong></td></tr>
+</table>
+
+<h3>1. Krótka charakterystyka organizacji</h3>
+<p class="section-note">Napisz krótko, czym zajmuje się organizacja i jakie procesy są w niej najważniejsze.</p>
+<table>
+  <tr><th class="question-col">Pytanie</th><th>Odpowiedź studenta</th></tr>
+  <tr>
+    <td class="question-col">Czym zajmuje się organizacja?</td>
+    <td>DEKA Furniture Sp. z o.o. to polska firma produkcyjna specjalizująca się w wytwarzaniu mebli tapicerowanych (sofy, narożniki, fotele, łóżka tapicerowane). Firma produkuje na zamówienie klientów B2B (sieci meblowe, sklepy stacjonarne w Polsce i UE) oraz B2C (sklep internetowy). Zakład produkcyjny zatrudnia ok. 220 pracowników.</td>
+  </tr>
+  <tr>
+    <td class="question-col">Kim są jej klienci / odbiorcy?</td>
+    <td>Klienci hurtowi B2B: sieci meblowe w Polsce i Niemczech, dystrybutorzy w Czechach i Skandynawii. Klienci indywidualni B2C: sklep online z możliwością konfiguracji tkaniny i wymiarów. Udział eksportu ~55% przychodów.</td>
+  </tr>
+  <tr>
+    <td class="question-col">Jakie są 2–4 najważniejsze procesy w tej organizacji?</td>
+    <td>1. Rozkrój tkanin obiciowych i pianki – kluczowy etap wpływający na koszt i odpad materiałowy.<br>
+        2. Szycie i tapicerowanie – ręczna i półautomatyczna produkcja pokrowców i obić.<br>
+        3. Montaż i kontrola jakości – składanie mebli, inspekcja wykończenia.<br>
+        4. Obsługa zamówień i logistyka – przyjmowanie konfiguracji, planowanie produkcji, wysyłka.</td>
+  </tr>
+  <tr>
+    <td class="question-col">Gdzie mogą występować powtarzalne zadania, opóźnienia albo problemy organizacyjne?</td>
+    <td>– Ręczne planowanie rozkroju tkanin generuje ~20% odpadu materiałowego (tkanina to 35–45% kosztu produktu).<br>
+        – Czasochłonne wycenianie zamówień niestandardowych (3–5 dni roboczych).<br>
+        – Brak prognozowania popytu → nadmiar lub niedobór zapasów materiałów.<br>
+        – Przestoje maszyn krojczych z powodu nieplanowanych awarii.</td>
+  </tr>
+</table>
+
+<h3>2. Możliwe obszary wykorzystania AI</h3>
+<p class="section-note">Wskaż co najmniej 3 możliwe zastosowania AI w tej organizacji.</p>
+<table>
+  <tr>
+    <th style="width:4%">Nr</th>
+    <th style="width:28%">Obszar / proces</th>
+    <th style="width:38%">Jak AI mogłaby pomóc?</th>
+    <th>Jaka byłaby potencjalna korzyść?</th>
+  </tr>
+  <tr>
+    <td style="text-align:center">1</td>
+    <td><strong>Optymalizacja rozkroju tkanin i pianki</strong></td>
+    <td>Algorytmy AI (optymalizacja kombinatoryczna / uczenie maszynowe) generują plany cięcia minimalizujące odpad – dopasowując kształty elementów do dostępnych rolek tkaniny.</td>
+    <td>Redukcja odpadu tkaniny z ~20% do &lt;12%; oszczędność 120–200 tys. zł rocznie na kosztach materiałów.</td>
+  </tr>
+  <tr>
+    <td style="text-align:center">2</td>
+    <td>Automatyczna wycena zamówień niestandardowych</td>
+    <td>Model ML predykuje cenę na podstawie parametrów: wymiary, rodzaj tkaniny, typ nóżek, termin dostawy – eliminując ręczne kalkulacje.</td>
+    <td>Czas wyceny skrócony z 3–5 dni do kilku minut; więcej zamówień obsłużonych bez wzrostu zatrudnienia w dziale handlowym.</td>
+  </tr>
+  <tr>
+    <td style="text-align:center">3</td>
+    <td>Predykcyjne utrzymanie ruchu maszyn krojczych (Predictive Maintenance)</td>
+    <td>AI analizuje dane z czujników (drgania, temperatura, zużycie ostrzy) i przewiduje awarie, planując przeglądy zanim nastąpi przestój.</td>
+    <td>Redukcja nieplanowanych przestojów o 30–40%; niższe koszty napraw awaryjnych.</td>
+  </tr>
+</table>
+
+<h3>3. Wybrany priorytet wdrożenia</h3>
+<p class="section-note">Spośród wskazanych pomysłów wybierz jeden, który warto wdrażać jako pierwszy.</p>
+<table>
+  <tr>
+    <th class="question-col">Pytanie</th><th>Odpowiedź studenta</th>
+  </tr>
+  <tr>
+    <td class="question-col">Który obszar wybierasz jako priorytet wdrożenia?</td>
+    <td><strong>Optymalizacja rozkroju tkanin i pianki z wykorzystaniem AI</strong></td>
+  </tr>
+  <tr>
+    <td class="question-col">Dlaczego właśnie ten obszar warto wdrażać najpierw?</td>
+    <td>Tkanina obiciowa i pianka stanowią łącznie 40–50% kosztu wyrobu gotowego. Nawet 6–8 pp. redukcja odpadu materialnego przekłada się bezpośrednio na wzrost marży. Efekty finansowe są mierzalne od pierwszego miesiąca działania systemu.</td>
+  </tr>
+  <tr>
+    <td class="question-col">Dlaczego to rozwiązanie ma sens z punktu widzenia czasu, jakości lub kosztu?</td>
+    <td>Krótki czas wdrożenia (2–4 miesiące). Nie wymaga zmian w linii produkcyjnej – tylko nowe oprogramowanie dla planisty. Niskie ryzyko technologiczne: na rynku istnieją sprawdzone narzędzia (np. Cutting Room, OptiCut, Gemini CAD). ROI poniżej 12 miesięcy.</td>
+  </tr>
+  <tr>
+    <td class="question-col">Dlaczego ten pomysł jest bardziej praktyczny niż inne?</td>
+    <td>W przeciwieństwie do predykcji awarii (wymaga montażu czujników IoT) czy automatycznej wyceny (wymaga dużego zbioru danych historycznych), optymalizacja rozkroju działa na istniejących danych zamówień dostępnych od pierwszego dnia wdrożenia.</td>
+  </tr>
+</table>
+
+<h3>4. Opis wybranego przypadku użycia AI</h3>
+<p class="section-note">Uzupełnij tabelę. Odpowiadaj konkretnie i odnosząc się do realiów organizacji.</p>
+<table>
+  <tr><th style="width:18%">Element</th><th style="width:34%">Co należy opisać?</th><th>Odpowiedź studenta</th></tr>
+  <tr>
+    <td><strong>Problem</strong></td>
+    <td>Co dziś działa źle, zbyt wolno albo nieefektywnie?</td>
+    <td>Planista rozkroju ręcznie układa wzory elementów tapicerskich na rolce tkaniny, co zajmuje 2–4 godziny dziennie i generuje ok. 20% odpadu. Przy rocznym zużyciu tkaniny wartości ~1,2 mln zł oznacza to 240 tys. zł zmarnowanego materiału rocznie.</td>
+  </tr>
+  <tr>
+    <td><strong>Użytkownik</strong></td>
+    <td>Kto będzie korzystać z rozwiązania?</td>
+    <td>Planista / kierownik rozkrojni (1–2 osoby). Po wdrożeniu system będzie generował gotowy plan cięcia, który pracownik jedynie zatwierdza i wysyła do maszyny krojczej.</td>
+  </tr>
+  <tr>
+    <td><strong>Wejście</strong></td>
+    <td>Na jakich danych, materiałach lub informacjach AI będzie pracować?</td>
+    <td>Lista zamówień produkcyjnych (wymiary i kształty elementów tapicerskich), parametry dostępnych rolek tkaniny (szerokość, długość, wzór / raport), priorytety zleceń produkcyjnych.</td>
+  </tr>
+  <tr>
+    <td><strong>Wynik</strong></td>
+    <td>Co AI ma wygenerować, uporządkować, przewidzieć lub usprawnić?</td>
+    <td>Optymalny plan rozkroju w formie wizualnej mapy cięcia (nesting layout) z wyliczonym procentem wykorzystania materiału; eksport do formatu CNC maszyny krojczej; raport dziennego zużycia materiałów.</td>
+  </tr>
+  <tr>
+    <td><strong>Korzyść</strong></td>
+    <td>Co poprawi się po wdrożeniu?</td>
+    <td>Odpad tkaniny spada z ~20% do &lt;12% → oszczędność ~96 tys. zł rocznie. Czas planowania rozkroju skraca się z 2–4 h do 20–30 min dziennie. Wzrost przepustowości linii rozkrojni o ~15%.</td>
+  </tr>
+  <tr>
+    <td><strong>Ryzyko</strong></td>
+    <td>Co może pójść nie tak?</td>
+    <td>Opór pracowników przed zmianą sposobu pracy. Błędy w danych wejściowych (złe wymiary w zamówieniach). Konieczność digitalizacji wzorów elementów (jednorazowy koszt). Zależność od dostawcy oprogramowania (lock-in).</td>
+  </tr>
+  <tr>
+    <td><strong>Miernik sukcesu</strong></td>
+    <td>Po czym ocenimy, że rozwiązanie działa dobrze?</td>
+    <td>Odpad materiałowy ≤ 12% (z obecnych ~20%) mierzony miesięcznie. Czas planowania rozkroju ≤ 30 min/dzień. Oszczędność kosztów materiałów ≥ 80 tys. zł w pierwszym roku wdrożenia.</td>
+  </tr>
+</table>
+
+<h3>5. Wstępny plan wdrożenia</h3>
+<p class="section-note">Odpowiedz na poniższe pytania. Ten fragment ma pokazać, czy potrafisz myśleć o wdrożeniu w sposób uporządkowany.</p>
+<table>
+  <tr><th style="width:40%">Pytanie</th><th>Odpowiedź studenta</th></tr>
+  <tr>
+    <td>Kto powinien być odpowiedzialny za wdrożenie?</td>
+    <td>Kierownik produkcji (właściciel projektu) + planista rozkrojni (kluczowy użytkownik) + dział IT (integracja z systemem ERP). Zewnętrzny dostawca oprogramowania jako partner techniczny.</td>
+  </tr>
+  <tr>
+    <td>Jakie dane lub zasoby będą potrzebne?</td>
+    <td>Historyczne zamówienia produkcyjne z ostatnich 12 miesięcy. Cyfrowe szablony wzorów elementów tapicerskich (biblioteka CAD). Dane o dostępnych rolkach tkaniny z magazynu (szerokość, długość, wzór). Dostęp do maszyny krojczej w celu integracji formatu pliku.</td>
+  </tr>
+  <tr>
+    <td>Jak będzie wyglądał prosty plan krok po kroku?</td>
+    <td><strong>Etap 1 (1–2 mies.):</strong> Audyt danych, digitalizacja wzorów elementów, wybór i zakup oprogramowania (budżet ~25–40 tys. zł).<br>
+        <strong>Etap 2 (2–3 mies.):</strong> Pilotaż na jednym produkcie (np. narożnik 3-osobowy), szkolenie planisty, weryfikacja wyników.<br>
+        <strong>Etap 3 (3–4 mies.):</strong> Pełne wdrożenie na wszystkie asortymenty, integracja z maszyną krojczą i ERP.<br>
+        <strong>Etap 4 (od 5 mies.):</strong> Monitorowanie KPI, optymalizacja parametrów modelu.</td>
+  </tr>
+  <tr>
+    <td>Jak sprawdzisz, czy wdrożenie się udało?</td>
+    <td>Miesięczny pomiar % odpadu tkaniny (cel: ≤ 12%). Porównanie kosztu materiałów/produkt przed i po (cel: spadek ≥ 8%). Ankieta satysfakcji planisty. Porównanie czasu planowania dziennego (cel: ≤ 30 min).</td>
+  </tr>
+</table>
+
+</body>
+</html>
